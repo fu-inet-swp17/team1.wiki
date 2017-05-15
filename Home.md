@@ -20,5 +20,5 @@
 |1     ||Doppel-H-Bruecke|6||
 |2     |Lochraster|||
 |1     |Litze|15 Meter||
-|1     |I2C Audio Treiber|2|Bei steve zu Hause|
+|1     |I2C Audio Treiber||2|Bei steve zu Hause|
 
