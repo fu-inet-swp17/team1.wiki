@@ -14,7 +14,8 @@
 |1     |Netzteil 12v 6A|Spannungsversorgung Motor||https://www.amazon.de/Netzteil-LED-Streifen-Bildschirm-Notebook/dp/B007S218EU|
 |1     |Netzteil 5v 5A(?)|Spannungsversorgung fuer LED und Controller||https://www.amazon.de/Schaltnetzteil-Netzteil-25W-MeanWell-RS-25-5/dp/B00MWQDAMU|
 |1     |ATX Netzteil|Alternative fuer das 12v und 5v Netzteil|||
-|1     |LCD Anzeige| Punktestand|4|https://www.conrad.de/de/lc-display-schwarz-gelb-gruen-b-x-h-x-t-80-x-36-x-10-mm-6h-ref-ev-183261.html?sc.ref=Product%20Details|
+|1     |LCD to I2C  |Pin Belegung|2|http://www.exp-tech.de/adafruit-i2c-spi-character-lcd-backpack|
+|1     |LCD Anzeige| Punktestand||https://www.conrad.de/de/lc-display-weiss-blau-b-x-h-x-t-75-x-268-x-108-mm-eadip162-dn3lw-181731.html|
 |1     |54LS151|8Bit Multiplexer Schatler/Taster|4|http://ecelabs.njit.edu/student_resources/datas/54LS151.pdf|
 |1     ||Doppel-H-Bruecke|6||
 |2     |Lochraster|||
