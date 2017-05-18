@@ -10,7 +10,7 @@
 |15    |Wiederstand     |100 Ohm fuer WS2811| |https://www.conrad.de/de/metallschicht-widerstand-100-axial-bedrahtet-1-w-royalohm-mor01sj0101a10-1-st-1289851.html|
 |15    |Kondensator     |Code 104 = 100 nF fuer WS2811| |https://www.conrad.de/de/keramik-kondensatoren-o0245110.html?tfo_ATT_NUM_ELECTRIC_CAPACITY=0.1%20%C2%B5F~~~100%20nF&tfo_ATT_LOV_RESISTOR_STYLE=radial%20bedrahtet&tfo_ATT_NUM_BASIC-GRID=2.5%20mm~~~2.54%20mm&sort=Price-asc|
 |15    |RGB LED 3mm / RGB LED SMD|LED's fuer Schalter/Taster angesteuert durch WS2811||https://www.leotechnik.de/home/optoelektronik/ws2811-set-1/|
-|1     |WS2811 Stripe|LED Band fuer Seitenleiste||https://www.amazon.de/WS2812-Stripe-integrierten-Controller-Anschlusskabel/dp/B00GXEFEEE|
+|1     |WS2811 Stripe|LED Band fuer Seitenleiste, insgesamt 2M||http://led-stuebchen.de/index.php?page=product&info=45|
 |1     |ATX Netzteil|5V, 12V und Schaltbar||https://www.conrad.de/de/pc-netzteil-lc-power-lc420h-12-v13-420-w-atx-ohne-zertifizierung-1166804.html|
 |1     |LCD to I2C  |Pin Belegung|2|http://www.exp-tech.de/adafruit-i2c-spi-character-lcd-backpack|
 |1     |LCD Anzeige| Punktestand||https://www.conrad.de/de/lc-display-weiss-blau-b-x-h-x-t-75-x-268-x-108-mm-eadip162-dn3lw-181731.html|
