@@ -1,6 +1,6 @@
 # Hardwareplannung
 
-![Erster Hardware Entwurf](https://raw.githubusercontent.com/fu-inet-swp17/team1/master/res/hardware-sketch.jpeg)
+![Erster Hardware Entwurf](https://raw.githubusercontent.com/fu-inet-swp17/team1/master/res/pictures/hardware-sketch.jpeg)
 *Erster Hardware Entwurf*
 ## Teileliste
 |Anzahl|Bezeichnung|Aufgabe|PIN Anzahl|Quelle|
