@@ -18,5 +18,5 @@
 |1     |L298H-Modul|Doppel-H-Bruecke|6|https://www.amazon.de/L298N-Bridge-Stepper-Controller-Arduino/dp/B013QTC18K/ref=sr_1_1?ie=UTF8&qid=1495103235&sr=8-1&keywords=l298|
 |2     |Lochraster|||
 |1     |Litze|15 Meter||
-|1     |I2S Audio Treiber||2|Bei steve zu Hause|
+|1     |I2S Audio Treiber|SAMR21 hat kein I2S Interface :disappointed: |||
 
