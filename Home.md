@@ -20,3 +20,22 @@
 |1     |Litze|15 Meter||
 |1     |I2S Audio Treiber|SAMR21 hat kein I2S Interface :disappointed: |||
 
+## Pinbelegung von SAMR21 
+
+Alle Pins koennen auf `EXT1` gelegt werden.
+
+|PIN|Funktion|Geraet|
+|---|--------|------|
+|PA4|GPIO|Motor 0|
+|PA5|GPIO|Motor 0|
+|PA6|PWM Channel 0|Motor 0|
+|PA13|GPIO|Motor 1|
+|PA28|GPIO|Motor 1|
+|PA7|PWM Channel 0|Motor 1|
+|PA16|I2C SDA|LCD|
+|PA17|I2C SLK|LCD|
+|PA18|GPIO|Taster/Schalter|
+|PA19|GPIO|Taster/Schalter|
+|PA22|GPIO|Taster/Schalter|
+|PA23|GPIO|Taster/Schalter|
+|PB22|GPIO|LED-Stripe|
