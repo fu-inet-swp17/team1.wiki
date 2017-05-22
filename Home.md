@@ -40,3 +40,12 @@ Alle Pins koennen auf `EXT1` gelegt werden.
 |PA22|GPIO|Taster/Schalter|
 |PA23|GPIO|Taster/Schalter|
 |PB22|GPIO|LED-Stripe|
+
+## Links zu Anleitungen / Tutorials / Datenblätter
+
+|Thema|Link|
+|---|------|
+|L298 H-Bridge|https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf|
+|L298 Tutorial 1|http://www.instructables.com/id/Arduino-Modules-L298N-Dual-H-Bridge-Motor-Controll/|
+|L298 Tutorial 2|http://www.strippenstrolch.de/1-2-9-motortreiber-298.html|
+|Pinbelegung ATX|http://www.computer-joldelund.de/netzteil.htm|
