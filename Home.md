@@ -20,8 +20,8 @@ Alle Pins koennen auf `EXT1` gelegt werden.
 
 |PIN|Funktion|Geraet|
 |---|--------|------|
-|PA4|GPIO|Motor 0|
-|PA5|GPIO|Motor 0|
+|PA22|GPIO|Motor 0|
+|PA23|GPIO|Motor 0|
 |PA6|PWM Channel 0|Motor 0|
 |PA13|GPIO|Motor 1|
 |PA28|GPIO|Motor 1|
@@ -32,8 +32,8 @@ Alle Pins koennen auf `EXT1` gelegt werden.
 |PB23|SPI CLK|LCD|
 |PA18|GPIO|Taster/Schalter|
 |PA19|GPIO|Taster/Schalter|
-|PA22|GPIO|Taster/Schalter|
-|PA23|GPIO|Taster/Schalter|
+|PA16|GPIO|Taster/Schalter|
+|PA17|GPIO|Taster/Schalter|
 |PB22|GPIO|LED-Stripe|
 
 ## Links zu Anleitungen / Tutorials / Datenblätter
