@@ -44,3 +44,4 @@ Alle Pins koennen auf `EXT1` gelegt werden.
 |L298 Tutorial 1|http://www.instructables.com/id/Arduino-Modules-L298N-Dual-H-Bridge-Motor-Controll/|
 |L298 Tutorial 2|http://www.strippenstrolch.de/1-2-9-motortreiber-298.html|
 |Pinbelegung ATX|http://www.computer-joldelund.de/netzteil.htm|
+|ws2812 Datasheet|https://github.com/cpldcpu/light_ws2812/blob/master/Datasheets/WS2812.pdf|
